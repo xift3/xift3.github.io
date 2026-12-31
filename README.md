@@ -18,3 +18,5 @@ Open index.html in a browser, or run a local HTTP server in this directory. Abou
 
 - The contact form submits directly to the configured Web3Forms form via its browser-side API. It keeps the visitor on the page, reports success only after the API confirms submission, and includes a honeypot for basic spam prevention. Verify the registered notification address and test delivery after publishing.
 - sLidebar v0.3 is listed as in development; add a release asset when available.
+
+<!-- Trigger a fresh GitHub Pages deployment. -->
