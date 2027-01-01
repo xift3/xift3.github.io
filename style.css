@@ -58,3 +58,9 @@ body,.name,.hero h1,a,button,.btn,.contact-panel form select{font-family:Comfort
 .app-gallery { width: 100%; }
 .app-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 520px) { .app-gallery { grid-template-columns: 1fr; } }
+
+/* Use the icons from the macOS app bundles. */
+.app-icon { background: url("assets/apps/caffeinebar-icon.png") center / cover no-repeat; font-size: 0; }
+.app-icon.trash { background-image: url("assets/apps/janitor-icon.png"); }
+.app-icon.slidebar-icon { background-image: url("assets/apps/slidebar-icon.png"); }
+.app-icon::before, .app-icon::after, .app-icon > * { display: none; }
